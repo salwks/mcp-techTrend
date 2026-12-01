@@ -1,11 +1,11 @@
 {
   "account": "choi.openai",
-  "generated_at": "2026-11-30T21:10:29.871979Z",
+  "generated_at": "2026-12-01T10:38:29.640051Z",
   "source": "pending unreported posts merged from GitHub Actions primary collector and Render backup watchdog",
   "queue_mode": "pending_unreported",
-  "archive_count": 1109,
-  "pending_count": 1109,
-  "observed_total_count": 1392,
+  "archive_count": 1125,
+  "pending_count": 1125,
+  "observed_total_count": 1408,
   "limitations": [
     "This file intentionally retains only posts not yet acknowledged in choi_report_state.json.",
     "Already-emitted posts are not re-added even if the crawler sees them again.",
@@ -13,6 +13,276 @@
     "A post can still be missed if it disappears before either collector observes it."
   ],
   "posts": [
+    {
+      "post_id": "4042478447829702652",
+      "published_at": "2026-12-01T10:30:05Z",
+      "text": "🚨 AI 연구소들이 약속한 '성공한 미래'를 미국인 다수가 거부했습니다.\n\n일하지 않아도 되는 세상은 65%가 싫다고 했고, AI가 모든 걸 결정하고 사람은 편하게 사는 미래는 67%가 나쁘다고 답했는데요.\n\n실리콘밸리 바깥에서 본 AI 유토피아를 정리했습니다 🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZxLr3D9f8",
+      "media": [
+        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/937226150_17999351166112832_4161427619148887163_n.webp?_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjQ3ODQ0NzgyOTcwMjY1Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuNDgwLnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=jOCuj1x4CxwQ7kNvwHWLGua&_nc_oc=AdqQlBONc7TgWYwF__RaDIgJ9fpVY45GTcg1Ne_vWnvEQJHGuH3KucvjZ0hMYaI-RIE&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVo7vfIgk8rZDQyPUMgur8GARp12cvXdRoAxmegRQnYLg&oe=6B145F6E"
+      ],
+      "engagement": {
+        "likes": 10,
+        "replies": 13,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042448668497282201",
+      "published_at": "2026-12-01T09:30:55Z",
+      "text": "Baidu가 일반 이미지를 편집 가능한 벡터 이미지로 변환하는 ERNIE Unlimited SVG를 오픈소스로 공개했습니다.\n\n이미지의 픽셀을 따라 그리는 기존 방식과 달리 객체, 윤곽선, 색상, 구성 요소 간의 관계를 파악한 뒤 SVG로 재구성하는데요.\n\n각 요소가 독립된 레이어로 구성되어 개별 편집이 가능합니다.\n\n활성 파라미터는 약 0.5B로 로컬에서 구동할 수 있으며, 로고나 아이콘뿐만 아니라 복잡한 PDF 문서, CAD 도면, 건축 설계도까지 변환할 수 있다고 합니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZqaVsiASZ",
+      "media": [
+        "https://scontent-iad3-1.cdninstagram.com/o1/v/t16/f2/m84/AQPvOh6aU_QxUkoyfIJ50VOqbDiZ0BLzDyJqzpaIp5eoQAWYur47ksaOOkxmj_WittG3wg8XuDsJ9qpjBDMENP9i8gH-jhd97YoWkTQ.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=dG_eOnnnwqYQ7kNvwHIvU33&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTkzMzIwNjUxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=bf19f4851f2e1d71&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8xMkM4MzUwNTlCOTE0OTQ5QUFBQzI4MEFFM0Q3RTE4NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VFQUI3MzMyNkREQzRDRTk4QUY3Njg4OUFGRkIwOTRBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAzPuegpP5PxUCKAJDMywXQDMIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQV6VEpiiRIB0tTWPaaCOItC-Yg-J4LUAri-CvhtNVJosA&oe=6B109B93"
+      ],
+      "engagement": {
+        "likes": 37,
+        "replies": 3,
+        "reposts": 6,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042433570043738024",
+      "published_at": "2026-12-01T09:00:55Z",
+      "text": "Ai2가 적은 연산 비용으로 AI 학습 과정을 연구할 수 있는 오픈소스 모델 Olmicro를 공개했습니다.\n\n275M부터 2.7B까지 총 5종의 소형 언어 모델(SLM)인데요.\n\n학습 과정에서 저장된 1,707개의 체크포인트와 옵티마이저 상태, 데이터 학습 순서까지 공개했습니다.\n\n덕분에 처음부터 모델을 학습하지 않고도 특정 시점부터 새로운 학습 방법을 실험할 수 있습니다.\n\nOlmicro 2.7B는 SmolLM3 3B의 절반도 안 되는 학습 토큰으로 비슷한 성능을 달성했다고 합니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZm-oKkjeo",
+      "media": [
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/938101243_17999282511112832_7508454195492234082_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjQzMzU3MDA0MzczODAyNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTE5OS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=a0cHcL-ukYEQ7kNvwGhgOuz&_nc_oc=Adq9dqOqdXcUnR8OPoPRa0dk3GGvFVm7iPq6rYaHKKU2He-59G5voXmiL9qkFl6KH2Y&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUR3qsgX7ILVhliofC_UPBoRD3uuRUH3RXg5_crrSwppQ&oe=6B148347"
+      ],
+      "engagement": {
+        "likes": 17,
+        "replies": 3,
+        "reposts": 3,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042418410864046735",
+      "published_at": "2026-12-01T08:30:48Z",
+      "text": "AI 해커를 역으로 해킹하는 보안 기술이 등장했습니다.\n\n보안 기업 NebuSec이 AI 해킹 에이전트를 겨냥한 7종의 허니팟(공격자를 유인하는 가짜 시스템) ArtexPot을 오픈소스로 공개했는데요.\n\n11월 15일 배포 이후 실제로 ARTEX를 포함한 두 종류의 AI 침투 테스트 에이전트가 접근했으며, 두 에이전트 모두의 명령어 실행 권한을 확보했다고 합니다.\n\nAI가 자율적으로 해킹하는 시대가 열리면서 공격을 수행하는 AI 에이전트 자체도 공격 대상이 되고 있네요.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZjiCFDPKP",
+      "media": [
+        "https://scontent-iad3-2.cdninstagram.com/o1/v/t16/f2/m84/AQMHgrjcGh6iL41nFtgywYUQlBF0xmLEs5g5qCpWlngCpzn8SnYDEy6FCDhgMYG1KJBChgKYabnVOCoVWBbN4j8FYJwgyxydfJzVWR0.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=1GpCWiQGiaQQ7kNvwFky_YT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTkzMzE5NjkxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9185f54172271e2d&_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC80MzI2MTQ2OUI4MkE0MjMyQkFFODhFNUEyNTcyRjcxM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgOy0w4GT-T8VAigCQzMsF0A0AAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQV2UlDfMjA0s9v5JMtfcaCdb3v2aTcl02Ftk1YHZAWVEg&oe=6B10983B"
+      ],
+      "engagement": {
+        "likes": 34,
+        "replies": 4,
+        "reposts": 10,
+        "quotes": 1
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042402890781901412",
+      "published_at": "2026-12-01T07:59:58Z",
+      "text": "올해의 단어는 '쓰레기 선동물'\n\nOxford가 2026년 올해의 단어로 'Slopaganda'를 선정했습니다.\n\nSlop(저품질 AI 콘텐츠)과 Propaganda(선전)의 합성어로, AI로 대량 생성한 콘텐츠를 통해 여론을 조작하거나 특정 메시지를 확산시키는 현상을 의미합니다.\n\n1920년대 처음 등장한 단어지만, 2025년 세 명의 연구자가 학술 논문에서 사용하면서 현재의 의미를 갖게 됐는데요.\n\nAI가 생성하는 저품질 콘텐츠를 넘어, 그것이 여론과 사회에 미치는 영향까지 주목받고 있습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZgAL4EUJk",
+      "media": [
+        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/937150530_17999331714112832_7727320721116181599_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjQwMjg5MDc4MTkwMTQxMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuOTYwLnNkci5yZWd1bGFyX3Bob3RvLkMzIn0%3D&_nc_ohc=BnwqPnrtH6QQ7kNvwFwzfbD&_nc_oc=AdqOlInKg8MtG3krFJCe8kXmD5MgIVP1_BBjgb36ubZCKAnIoLWfXG0O6K9rmFeDlos&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUPISUAQEEP7aa9UIkQFn8Agqbro_6uddkgc95152FQog&oe=6B14913E"
+      ],
+      "engagement": {
+        "likes": 70,
+        "replies": 2,
+        "reposts": 11,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042387784476059735",
+      "published_at": "2026-12-01T07:29:57Z",
+      "text": "앤트로픽이 AI 에이전트의 문서 검색 비용을 줄이는 Knowledge Wiki 구현 예제를 공개했습니다.\n\n질문할 때마다 원본 문서를 검색하는 대신, 문서의 핵심 정보와 출처를 Markdown 기반 위키로 구축하는 방식인데요.\n\n벤치마크에서 소형 모델은 대형 모델의 원본 문서 검색 방식과 비슷한 성능을 내면서 답변당 비용은 약 15분의 1에 불과했습니다.\n\n초기 구축 비용은 평균 19달러이며, 약 240번의 질문부터 비용 절감 효과가 발생한다고 합니다.\n\n기업 내부 문서 검색이나 법률 검토 등에 활용할 수 있습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZckXCEuhX",
+      "media": [
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/937976835_17999232456112832_3699651784384097808_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM4Nzc4NDQ3NjA1OTczNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjA4MC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=6lF7098lXcwQ7kNvwF0oJmx&_nc_oc=AdpRV_1IsmIMqZXUYP6o4JKwSKG5YJwBUznbad-imMj34Ns4T01xO3itNmUIOEQcQJY&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWzEHvLQ_Y1vJmHzG27mhfySGiz4lsVK2p5esO_LXRnGw&oe=6B1465DF"
+      ],
+      "engagement": {
+        "likes": 93,
+        "replies": 5,
+        "reposts": 15,
+        "quotes": 3
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042372953357830684",
+      "published_at": "2026-12-01T07:00:29Z",
+      "text": "🚨 대 구글의 반격이 시작됐습니다.\n\nOpenRouter에 따르면 2026년 들어 처음으로 구글의 AI 모델에 지출된 일일 API 비용이 앤트로픽을 넘어섰습니다.\n\n전체 AI 모델 제공업체 중에서도 1위를 차지했는데요.\n\n단순 토큰 사용량이 아닌 실제 지출 금액을 기준으로 집계한 결과입니다.\n\nGemini 4 Neon 출시 이후 개발자들의 관심이 구글로 향하고 있는 모습인데요.\n\n신규 모델을 테스트하기 위한 일시적인 수요인지, 본격적인 시장 점유율 변화의 시작인지 지켜볼 필요가 있겠습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZZMieikoc",
+      "media": [
+        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/940432276_17999331921112832_1493679106374866086_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM3Mjk1MzM1NzgzMDY4NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTIwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=gaPhRVWMJh8Q7kNvwHiC0ts&_nc_oc=AdpoEF6RIxwMwVouocdkcH3mZINmuwmS6QNIoVZ1NAej9WQ6kReOaJXuDvSduw87Ahk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUuWbSeWcDbYA3ri2UvC1fx0UIoVB8Ilt0z0GaHzLkzvg&oe=6B1461F3"
+      ],
+      "engagement": {
+        "likes": 63,
+        "replies": 7,
+        "reposts": 3,
+        "quotes": 1
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042357704328352157",
+      "published_at": "2026-12-01T06:30:11Z",
+      "text": "오픈AI가 200억 달러 규모의 투자금 조달에 어려움을 겪고 있습니다.\n\nFinancial Times 보도를 인용한 게시물에 따르면, 당초 1조 4,000억 달러의 기업가치로 300억 달러를 조달하려 했지만, 기업가치와 조달 목표를 각각 1조 2,500억 달러와 200억 달러로 낮췄다고 하는데요.\n\n오픈AI는 2027년 매출이 올해의 3배인 1,050억 달러에 달할 것으로 전망하고 있습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZVuotjhGd",
+      "media": [
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/937671410_17999331759112832_4713960958423870329_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM1NzcwNDMyODM1MjE1Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTIwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=6JnPPxEDT20Q7kNvwFgh2n4&_nc_oc=Adptu0daiPxwiJRBEKo5hrSci2OvAXhnaPKo-8tvU-Ae1qMKwTXSqMcilWyHBRbHxYs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUoJxBORJHk1ovZAoJ4XR5ksT0H2QtJbWV5yhCJt3WsIg&oe=6B1474B9"
+      ],
+      "engagement": {
+        "likes": 20,
+        "replies": 2,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042351439195873564",
+      "published_at": "2026-12-01T06:17:44Z",
+      "text": "🚨 코덱스 리셋",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZUTd2jyEc",
+      "media": [
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/936354866_17999332620112832_2477695727099764626_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjM1MTQzOTE5NTg3MzU2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTE3OS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=QXLW84yOY4sQ7kNvwFZ-hOI&_nc_oc=AdoinjlePoTY7pEUU63STsAcH7SgpUKBC8IYIJKkhZpx0wmu13W1YNdxmvx-ksG6Blk&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVJ8j-klr3fP3aTyckAKzcHU6HObRf0s26_GouIpV8XIQ&oe=6B145D1A"
+      ],
+      "engagement": {
+        "likes": 84,
+        "replies": 23,
+        "reposts": 2,
+        "quotes": 1
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042342862431245275",
+      "published_at": "2026-12-01T06:00:42Z",
+      "text": "Embo가 세계 최대 규모의 휴머노이드 제어 AI 모델 Cortex를 공개했습니다.\n\n35B 규모의 Transformer 모델로, 인터넷 영상과 실제 휴머노이드 로봇의 데이터를 학습했는데요.\n\n클라우드에서 초당 30회 로봇을 제어하며, 40가지 이상의 전신 이동 및 물체 조작 작업을 수행할 수 있습니다.\n\n찬장에서 그릇을 꺼내 식기세척기에 넣고 다시 정리하는 연속 작업도 가능합니다.\n\n특히 학습 연산량이 증가할수록 실제 작업 성공률도 일정한 법칙에 따라 높아진다고 하는데요.\n\n로봇 AI에서도 스케일링 법칙이 관찰되고 있습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZSWqHjNPb",
+      "media": [
+        "https://scontent-iad3-2.cdninstagram.com/o1/v/t16/f2/m84/AQO2EdE_MGNlkLfB48msQyzvtNkqnG0GzKwexPReIGuZ_iiB0EYpUh0EznKyJ7Mxodt8g4wf1_ayTyAuclVFIZ99soMJSRrAEkN1Zyc.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=V4vU5dwyIcAQ7kNvwHpVdNW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTkyODE2NDcxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9bae0b647336fb21&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82NjI2QTIxQTYzMUU0QzU4OUIwODcwM0E2OEYyNzMyM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0UzQzRGQTIyODNEQTQ4ODNCQzFEOUUxQkJBODNGODIxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAys7MipD5PxUCKAJDMywXQE7HztkWhysYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2uB2Dxs8wf6Vbp3rG4o0OdWSSVhe92umlAg8R_GrR7MU_dsnF05rdQi3giJJZrFohU_s2F6u0d7OxYP-_09AKC1QzpuLZvWI_Bt5s6LwgppqJi_89RQRpRZ2Bg&oh=00_AQUuja081Ub10YbIeaghO3vrsgR3iYmBAzJHPUdPlicYaQ&oe=6B1067D5"
+      ],
+      "engagement": {
+        "likes": 18,
+        "replies": 1,
+        "reposts": 3,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042330402664159057",
+      "published_at": "2026-12-01T05:35:57Z",
+      "text": "🚨 오픈AI와 앤트로픽이 같은 날 '속도를 늦추겠다'고 발표했습니다.\n\n그런데 공개 모델이 느려지는 동안 회사 안의 AI는 다음 AI를 만들며 더 빨라지고 있고, 그 고리는 미국의 두세 회사 안에서만 돕니다.\n\n안전이라는 말 뒤에 숨은 권력과 돈의 계산, 미국 안에서만 도는 재귀적 자기개선이 한국을 포함한 세계와 벌릴 격차까지 정리했습니다 🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZPhWDjxdR",
+      "media": null,
+      "engagement": {
+        "likes": 37,
+        "replies": 43,
+        "reposts": 3,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042297306669773351",
+      "published_at": "2026-12-01T04:30:11Z",
+      "text": "Mistral AI가 이미지, 영상, 다국어 텍스트를 함께 검색할 수 있는 임베딩 모델 Clipstral을 공개했습니다.\n\n1.2B 규모의 공개 가중치 모델로, 서로 다른 형태의 데이터를 동일한 벡터 공간에 표현합니다.\n\n예를 들어 로봇의 작업 영상 100개 중 물건을 떨어뜨리는 장면을 텍스트로 검색하면 해당 영상의 2초 구간까지 찾아낼 수 있습니다.\n\n4B 이하 공개 가중치 멀티모달 모델 중 이미지·영상 검색에서 최고 성능을 기록했으며, NVIDIA H100 또는 H200 한 장에서 구동됩니다.\n\n모델 가중치와 소스코드도 공개됐습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZH_vAkfIn",
+      "media": [
+        "https://scontent-iad3-2.cdninstagram.com/o1/v/t16/f2/m84/AQPHILxJ82QqGXqevoD1dNO4qx7NyYp-9NefuZfTo8V64x5jQsjq_a9HiqLzfJYrxhZNU07WbGOvkhpNnDAx3q8XEoNy3G6ueFWCstw.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=d4nvvUIo-s0Q7kNvwFiiWyO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTkyODE5NjgxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6ODUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c46bd604a8a639fd&_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85QUNGRDJFMjI3NjU0RDgzQTkyMDA3RTgxN0U3QjZDRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgJPf_oyQ-T8VAigCQzMsF0BVWZmZmZmaGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQULvy65OgTbNEPVWrNXCYJgyJqK-G3w5va_Jf19L8JOdQ&oe=6B107F1E"
+      ],
+      "engagement": {
+        "likes": 18,
+        "replies": 3,
+        "reposts": 1,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042282197209558576",
+      "published_at": "2026-12-01T04:00:10Z",
+      "text": "🚨 AI를 활용한 사이버 공격이 국가 안보의 현실적인 위협이 되고 있습니다.\n\n캐나다 정부가 AI를 활용한 것으로 추정되는 사이버 공격을 공식 발표했는데요.\n\n최근 수주간 정부 내부 네트워크에서 무단 접근 활동이 감지됐으며, 보안 패치를 적용하는 동안 일부 정부 웹사이트와 서비스가 일시 중단될 수 있다고 합니다.\n\n캐나다 사이버보안센터는 AI를 활용하면 여러 단계의 공격을 자동화하고 다수의 대상을 동시에 공격할 수 있어 방어할 시간이 줄어든다고 설명했는데요.\n\n현재 피해 범위와 정보 유출 여부를 조사 중입니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgZEj3Oj64w",
+      "media": [
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/937275795_17999315850112832_2252414460885134222_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjI4MjE5NzIwOTU1ODU3Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMjM1OC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=WzZCZABeaf8Q7kNvwHstvwW&_nc_oc=AdrP3RNJGmKhYCHvDL9qSCruxaz0738CPvn9vnB7s4Sp0rJsT3dBf20Fa5FBWtLtW-g&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUG7MSYl7FuITJL9uMpNZeC8c0vaUKIIzWS0SDBlosInA&oe=6B146605"
+      ],
+      "engagement": {
+        "likes": 12,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042259579693639373",
+      "published_at": "2026-12-01T03:15:14Z",
+      "text": "🚨 AI가 수학 문제를 푸는 단계를 넘어, 처음으로 새 이론을 세웠다는 평가가 나왔습니다.\n\n오픈AI가 내부 모델로 쓴 86쪽짜리 텐서 기하학 논문 하나에서 행렬 곱셈 지수 9/4, 1960년부터 열려 있던 해바라기 추측, VP≠VNP 같은 결과가 줄줄이 나왔는데요.\n\n스탠퍼드 수학자가 'AI가 수학의 볼록 껍질 밖으로 나간 첫 사례일 수 있다'고 부른 이 논문을 쉽게 정리했습니다 🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgY_avBjybN",
+      "media": [
+        "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939661732_17999315988112832_7158499483899715063_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjI1OTU3OTY5MzYzOTM3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTIyMi5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=tgcjH6pR8EMQ7kNvwGN_5CC&_nc_oc=AdrUlxSdZ2jj3Yj8jGWdUd9nXAR5YMMOm2Pct8L5qC85DxI4ivtjMWBw70Jz7FQbNVw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVeQCucMvIiSECHPZY6A_Ce56hn7g2G0X4U9zs5wRuh9Q&oe=6B1483AF"
+      ],
+      "engagement": {
+        "likes": 36,
+        "replies": 14,
+        "reposts": 1,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042251978750807377",
+      "published_at": "2026-12-01T03:00:08Z",
+      "text": "🚨 일주일 동안 세계를 들썩이게 한 'AI 암호 해독' 소문의 정체가 나왔습니다.\n\n앤트로픽 미공개 Claude 모델이 양자내성암호 ML-KEM과 ML-DSA의 바탕인 격자 문제를 양자컴퓨터로 푸는 새 알고리즘을 찾았는데요.\n\n실제 키 크기에서는 양자 연산 2의 1000제곱 번으로도 모자라는 '은하급' 이론 결과입니다.\n\n소문의 전말부터 지금 바뀌는 것과 앞으로 위험한 것까지 정리했습니다 🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgY9sIGD81R",
+      "media": [
+        "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/933781018_17999314578112832_7220344603381307559_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjI1MTk3ODc1MDgwNzM3Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTMwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=5I79HaRX_PkQ7kNvwFbLhBx&_nc_oc=AdpT1xM-Ft0haNEdINRTOrmJjmc4uegeN4Et1MrSrmqaGWfFl-9nFcKPYuy0XFNmHno&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_gid=tQqEL0rpQqu1RiYaAinoOA&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUf2BtauJ-GMihSI25sYZX2ydrgdwAj7ADX5mTnmkf0Qw&oe=6B146265"
+      ],
+      "engagement": {
+        "likes": 107,
+        "replies": 23,
+        "reposts": 12,
+        "quotes": 2
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
+    {
+      "post_id": "4042206611295525537",
+      "published_at": "2026-12-01T01:30:00Z",
+      "text": "앤트로픽이 코드의 보안 취약점을 자동으로 검사하는 Claude Security 플러그인의 기능을 확장했습니다.\n\nGitHub Actions와 연동해 PR이 생성되면 보안 취약점을 검사하고, 수정 코드를 제안하거나 코드 병합을 차단할 수 있는데요.\n\n기존 보안 스캐너의 검사 결과를 분석해 실제 취약점을 선별하고 수정 우선순위를 정해줄 수도 있습니다.\n\n현재 베타로 제공되며, GitHub Actions에서는 구독 계정 인증을 지원하지 않습니다.\n\n앞으로는 AI 에이전트가 개발하고, 또 다른 AI 에이전트가 보안을 담당하는 구조가 보편화되겠네요.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgYzX8XAVqh",
+      "media": [
+        "https://scontent-den2-1.cdninstagram.com/v/t51.82787-15/933629799_17999281422112832_3142849844800559679_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MjIwNjYxMTI5NTUyNTUzNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHMuMTIwMC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=8WFZ_eoorRAQ7kNvwFbdzee&_nc_oc=AdoVocz2dlt-6QrYGG26YzsF7jhYjfrAH_k8LFq5fXekwG5ngsfG6bvWAIjK4fsjHiQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-den2-1.cdninstagram.com&_nc_gid=m57NrVWv6J942v3kIzv3kw&_nc_ss=7a30f&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUYtkAJWY6QoqIVJvjwvEhSP6mgEK0YMbSd1fArTnQJaw&oe=6B1478EE"
+      ],
+      "engagement": {
+        "likes": null,
+        "replies": null,
+        "reposts": null,
+        "quotes": null
+      },
+      "first_seen_at": "2026-12-01T10:38:29.640051Z",
+      "last_seen_at": "2026-12-01T10:38:29.640051Z"
+    },
     {
       "post_id": "4042070905881372076",
       "published_at": "2026-11-30T21:00:22Z",
@@ -18740,7 +19010,7 @@
   ],
   "watchdog": {
     "status": "ok",
-    "recovered_to_archive_count": 0,
+    "recovered_to_archive_count": 1,
     "backup_only_current_count": 1
   }
 }
