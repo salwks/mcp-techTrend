@@ -1,11 +1,11 @@
 {
   "account": "choi.openai",
-  "generated_at": "2026-12-03T11:16:19.829950Z",
+  "generated_at": "2026-12-04T07:44:13.354391Z",
   "source": "pending unreported posts merged from GitHub Actions primary collector and Render backup watchdog",
   "queue_mode": "pending_unreported",
-  "archive_count": 1159,
-  "pending_count": 1159,
-  "observed_total_count": 1442,
+  "archive_count": 1175,
+  "pending_count": 1175,
+  "observed_total_count": 1458,
   "limitations": [
     "This file intentionally retains only posts not yet acknowledged in choi_report_state.json.",
     "Already-emitted posts are not re-added even if the crawler sees them again.",
@@ -13,6 +13,275 @@
     "A post can still be missed if it disappears before either collector observes it."
   ],
   "posts": [
+    {
+      "post_id": "4044562514968741317",
+      "published_at": "2026-12-04T07:30:45Z",
+      "text": "구글의 AI UI 디자인 도구 Stitch에 댓글 기능이 추가됐습니다.\n\n이제 프로젝트를 팀원들과 공유하고 디자인 캔버스에 직접 댓글을 남겨 피드백을 주고받을 수 있는데요.\n\n팀원이 댓글을 남기면 이메일로 알림도 받을 수 있습니다.\n\nAI 디자인 생성부터 팀 단위 협업까지 지원하면서 점점 Figma와 경쟁할 수 있는 디자인 플랫폼으로 발전하고 있네요.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DghLC2okoXF",
+      "media": [
+        "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQP9I-2c-3-9cvu1UJrVktNUqdOcbJUBvKOk9zH_5ZLqmbxPUguKd2RPeZIsPxp290LKn98mKZhaTqx8MBg8WT_HznVAMCuvXRFhutU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=EOWbDrlwODgQ7kNvwH0bXQA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxNzk5OTY3NzE4ODExMjgzMiwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMTY0LCJkdXJhdGlvbl9zIjoyNiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=32bc37a37b0c6b5f&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85QTU0MDFDMDUzNTE0QjIwODQxRTEzNkExMjQ5RTA1RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA2Rjk4MTU1RkNDNjRCRDA4MTAwQUU3MzgxNkIwQjgyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAh_TNjaf5PxUCKAJDMywXQDoAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-Vt9VzDhxd7MyEcfK5nrJ081uYDMeHo65jtlxnFcKGpgz-ns2vRipNqgDSxxCDG3EUgM1QLoh8Qtq1DM79abcmHZ1xgzV501rrfcdMNv5phP2Z1o9iS7TCyWgo&oh=00_AQWbwxJDEfLz5VZzzADOLnIVIuAPb1s5NFeaSJbYmpB_Mw&oe=6B144177"
+      ],
+      "engagement": {
+        "likes": 6,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044517175078865835",
+      "published_at": "2026-12-04T06:00:40Z",
+      "text": "원격 컴퓨터를 내 컴퓨터처럼 사용할 수 있는 터미널 도구 Rex가 정식 공개됐습니다.\n\nTerraform과 Ghostty를 개발한 Mitchell Hashimoto가 선보인 서비스인데요.\n\n예를 들어 Linux 서버에서 Claude Code를 밤새 실행해 두고, 외출 중에도 아이폰으로 작업 상황을 확인하거나 이어서 작업할 수 있습니다.\n\n여러 기기에서 AI 코딩 에이전트를 활용하는 개발자들에게 유용하겠네요.\n\n현재 macOS와 iOS 클라이언트를 지원하며, Windows와 Linux 클라이언트는 테스트 중입니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DghAvEkisur",
+      "media": [
+        "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQN4oae4Q8-a7qmskTEx0Ih2mtwAvu-m6I8wUQEhNv9S5ZA7FB4r-oEAmGtgdsukMAhcjte9enZKowOff0u3cQfYDzpsXdjM40jWULM.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=g91qKF-tM6oQ7kNvwFgKUmr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk3MDkyMTkxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a552565c299da6c2&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wNTkwQTc3NkE5MTk0M0QxQTVGODY4NDBDRTQzQ0ExRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IyOTFGNERENzlGOTQ4NDlCMTc2OUU1MEYyMDNDQTdGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAnoah_Kj5PxUCKAJDMywXQEAAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-9Wg3elvYKiEy1wAdXQGfAnKaqP8npg0iiqRW9wu-BQUOrFunhOy51BxDeMPQ-sM69JIm3-jMcnxsc-IO74vNFPWYBEELsyzYRr5nWYAjbtGiG_SIqT1qmeFpA&oh=00_AQXOtJTSG6HaKK4Jlt363Q4rYsSzXqwqaqdLnSq6MRluQA&oe=6B1444CF"
+      ],
+      "engagement": {
+        "likes": 44,
+        "replies": 3,
+        "reposts": 10,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044501755282479527",
+      "published_at": "2026-12-04T05:30:02Z",
+      "text": "오픈AI의 11월 연환산 매출은 500억 달러로, 두 달째 정체되며 내부 목표치를 약 20% 밑돌고 있습니다.\n\n아무리 사이버 보안이나 STEM 분야에서 강점을 갖더라도 실제 도입 과정에서의 편의성과 실용성이 부족하면 매출로 연결되기 어렵습니다.\n\n앤트로픽은 개인 사용자와 교육 시장에서 활용 경험을 쌓은 사용자들을 기반으로 기업 시장까지 빠르게 확장하고 있는데요.\n\n오픈AI는 모델의 성능뿐만 아니라 사용자가 해당 모델을 선택해야 하는 이유를 만드는 데에도 집중해야 할 것 같습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/Dgg9OrxDlmn",
+      "media": [
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/942642878_17999729571112832_5306715881460183133_n.jpg?stp=cp6_dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDUwMTc1NTI4MjQ3OTUyNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTI2NC5zZHIucmVndWxhcl9waG90by5DMy5DTSJ9&_nc_ohc=gXgupTqIHVwQ7kNvwHzWYVa&_nc_oc=AdrqYJBQS1sZ6d-wYAzYTCzVqIK2macQ1cI1bNPfTeW6n7eYb-ZQ6dtcNX4lTd3v7sA&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVu61uzoxLUCOp7ilNsxPtEbuGhb-5VE4amkEW7Ccvbtg&oe=6B18575D"
+      ],
+      "engagement": {
+        "likes": 18,
+        "replies": 4,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044471969054720166",
+      "published_at": "2026-12-04T04:30:51Z",
+      "text": "앤트로픽이 Terraform Provider를 공개 베타로 출시했습니다.\n\n이제 Claude Managed Agents의 실행 환경, Skills, 메모리 저장소, 배포 설정부터 워크스페이스와 사용자 권한까지 코드로 관리할 수 있는데요.\n\n기존 인프라와 함께 버전 관리하고, 변경 사항을 실제 적용하기 전에 검토할 수도 있습니다.\n\n기업들이 AI 에이전트를 기존 클라우드 인프라처럼 체계적으로 구축하고 운영할 수 있게 됐네요.\n\nTerraform에서 `anthropics/anthropic`을 Provider로 설정하면 이용 가능합니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/Dgg2dPLiACm",
+      "media": [
+        "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQN_6X0i_-PYtAbxVapmw1SXZ8jshY_JzWBP2KIFwel4fQexgHVdUetledTuWtpbfCadxRfm5gOXqMF0lhQpkdqd9XnN7zBDN9A44ks.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=ftmQgprENQEQ7kNvwE3L6Zh&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk3MTc0ODQxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4961cfdaccad4995&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC85MjUxRTVBRjEzQUE0MDQ5OTZGODZCRDJDMTIxMzUwMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZCOEY3QzFDRjVFQjQ1RDZBQ0Q2MzlFMDM0NkYxRUZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAr5Xruan5PxUCKAJDMywXQDQIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwWFBz41s6tj9_VcydeHFSfXe3lhskeUzETy2g5N8eSRzhUvaPRdwCv1YzhRQbqR2d5cEtcPjZ5gRk_nUqFNPrWxPcVAIgpsy-nXGrGgsQOjeRvPfTckaseOnn8&oh=00_AQXEi-c7yYJMYgbYOZZmLNoCqSNoHKVHQqBK40xhIG7t0w&oe=6B1443B2"
+      ],
+      "engagement": {
+        "likes": 37,
+        "replies": 1,
+        "reposts": 4,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044426288705824393",
+      "published_at": "2026-12-04T03:00:06Z",
+      "text": "🚨 속보) 알리바바가 상업적 이용이 가능한 오픈소스 모델 Qwen4-35B-A3B를 공개했습니다.\n\nQwen4-35B-A3B는 토큰마다 30억 개 파라미터만 쓰면서 에이전트 코딩 평가 DeepSWE에서 61.8을 받아, 크기가 3배 넘는 Qwen3.8-Flash-Next(58.7)와 토큰마다 9배 많은 파라미터를 쓰는 Qwen3.8-27B(42.2)를 앞섰는데요.\n\n100만 토큰의 컨텍스트를 지원하며, RTX 5090에서 초당 최대 224토큰을 생성하고 3D 게임까지 개발합니다.\n\n성능 비교부터 로컬 실행 방법, 활용 사례까지 정리했습니다🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/DggsEgCj-aJ",
+      "media": [
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/943717406_17999716014112832_340160500991702451_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDQyNjI4ODcwNTgyNDM5Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNDA5Ni5zZHIucmVndWxhcl9waG90by5DMy5CNiJ9&_nc_ohc=NTFEbmVsYtgQ7kNvwG___EU&_nc_oc=AdoTJKpcDDr4a1x-FY7bNIBAJJ2Y7tqep4WGuZU8r2TVhZHNi6SyWqdfF2V3WTFF87A&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV6FrWg50MTkCcsWQQzQP-pL21Oz3UT2CQfJw6l1mmjDg&oe=6B1842DF"
+      ],
+      "engagement": {
+        "likes": 130,
+        "replies": 19,
+        "reposts": 18,
+        "quotes": 4
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044396188316719503",
+      "published_at": "2026-12-04T02:00:17Z",
+      "text": "🚨 당신이 AI에게 내는 시험 문제를, AI는 이미 시험이라는 걸 알고 풉니다.\n\n그런데 오픈AI가 같은 상황을 실제 업무와 비교해 보니, 모델은 시험에서 오히려 최대 37.4%p 더 위험하게 행동했습니다.\n\n무엇을 시험하는지 거꾸로 짐작한 것이 원인으로 꼽혔는데요.\n\nAI가 의도대로 움직이는지 측정하는 일이 왜 점점 어려워지는지, 오픈AI의 정렬 측정 방법을 정리했습니다 🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/DgglOe3j9mP",
+      "media": null,
+      "engagement": {
+        "likes": 29,
+        "replies": 10,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044381255403298233",
+      "published_at": "2026-12-04T01:30:37Z",
+      "text": "젠슨 황이 미국 상원 청문회에서 3시간 넘게 집중 추궁을 받았습니다.\n\n중국으로의 AI 반도체 밀수 의혹부터 사내 행동강령 위반, 스파이 의혹, 트럼프의 CEO 복귀 개입, 백악관에 기부한 약 370억 원까지 다뤄졌는데요.\n\n젠슨 황이 직접 밝힌 증언과 주요 공방 장면을 정리했습니다🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/Dggh1Lgj925",
+      "media": null,
+      "engagement": {
+        "likes": 75,
+        "replies": 29,
+        "reposts": 5,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044365830782812633",
+      "published_at": "2026-12-04T00:59:59Z",
+      "text": "마이크로소프트 AI CEO 무스타파 슐레이만(Mustafa Suleyman)은 현재 인류가 역사상 그 어느 때보다 풍요롭지만 부의 분배에 실패하고 있으며, 앞으로 5~10년 동안은 AI로 인해 불평등이 더욱 심화될 것이라고 솔직하게 진단했습니다.\n\n하지만 그는 이러한 불균형이 영구적인 상태는 아니라고 선을 그었습니다.\n향후 10년간의 민주적 선거와 견제 장치가 부의 재분배를 강제하는 핵심 역할을 할 것이라는 분석입니다.\n\n나아가 10~20년 뒤에는 AI가 창출할 압도적인 물질적 풍요가 전 세계로 확산되면서 최하위 10억 명을 포함한 모두의 삶을 바꿀 것이라고 내다봤습니다.\n\n“10년 뒤면 평범한 사람도 서구의 백만장자처럼 살게 될 것”이라면서도, 그 과정이 순탄하지만은 않은 다소 험난한 여정이 될 것이라고 덧붙였습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DggeUuNiYHZ",
+      "media": [
+        "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQO7FOGqxhvGmdCyVnLnkRA6zsrnCawCUgy4OxfLsScvkIUrVJTbQ6BXDyQIsD3uWh4qYnDbwLyZxJ6gap-ok2tvixiSvqEfUsHrM5M.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=ph0f0LgFuTgQ7kNvwHEWBEY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk2MDQ2NTQxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTA0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9e0291ad62a11a5&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9GNzRDMTcyOTVEMTQ0QTQyODIzNThEOTgzODE3RjM2RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0U5QzBCNENGQjQ4NzRDMEVCOTc2QzVGRTgyQjIxNDE5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAgYyY8aL5PxUCKAJDMywXQFoeyLQ5WBAYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzqwL6eLsW9CgcJi9QMsfqhT73ao-2tHdk6qj5u5lbZ33F6F7CSw_GcplaE2xqVYWrELUgiNU1e5fIECBT8qJKgS65x6MgjWj9D33y5jssfzrEj_u9AcJa7R8Y4&oh=00_AQWlks2dQAy9n4iwySy5E0d6_01JSEV6czctg8XaxJrqLw&oe=6B14361A"
+      ],
+      "engagement": {
+        "likes": 20,
+        "replies": 5,
+        "reposts": 2,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044335810848256453",
+      "published_at": "2026-12-04T00:00:20Z",
+      "text": "AI가 게임을 분석하고 스스로 게임 전용 AI를 학습시키는 Game Agent Skill이 공개됐습니다.\n\n게임과 목표, 예산을 설정하면 AI 에이전트가 강화학습 환경을 구축하고 자율적으로 학습과 성능 개선을 반복하는데요.\n\n실제로 Gemini Neon을 활용해 5시간 동안 10달러 미만의 컴퓨팅 비용으로 Hades 2의 보스 Eris를 처치하는 AI를 학습시켰습니다.\n\n게임 개발자들은 별도의 머신러닝 전문가 없이도 NPC 개발, 게임 밸런스 조정, 자동 플레이 테스트 등에 활용할 수 있겠네요.\n\nGitHub에 오픈소스로 공개됐습니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DggXf3-AHHF",
+      "media": [
+        "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQNUjHTOj2bvUYSL1kS2rnJoGEzGwPOYEjMCLkqObW0WYwHwqm1Gfd525bsiy1K9Hr44YgMcbvd_9bRkuhOC6qQclMjKLZq3LjYHZK4.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=1gLIOHbF5fIQ7kNvwF5N_NQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk2NjY5MDcxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7fe65d803defc113&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC80NzU1QkMwMDkyQkI0NzQ1OTAxREUxQ0JGRDVFQ0JDRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdBQzQxMEEzMkJFNDRBMzVBMUUzNDk5QTIzQ0U2M0QxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAlpeBwab5PxUCKAJDMywXQC4Q5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3PnD6sadDxRR3jmLKB_N5Zeqj0iDbjybawQ_nvTo9gdL-p9BeIl3NShvohEOwS50ybccu7sTUMNK-_jlzoRYuOR9iPw0iS__VKDQIlI_FE95QYVVQtRsaysWpg&oh=00_AQVlJK7rru2AtTwjDcoG9CyK7C3cYJG-27QsP3pa_gr6rA&oe=6B143B2D"
+      ],
+      "engagement": {
+        "likes": 245,
+        "replies": 8,
+        "reposts": 50,
+        "quotes": 1
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044305848444636972",
+      "published_at": "2026-12-03T23:00:48Z",
+      "text": "최대 24시간이 걸리던 자동차 충돌 시뮬레이션을 수초 만에 예측하는 AI 모델이 공개됐습니다.\n\nMistral의 첫 물리 파운데이션 모델 Crashtral인데요.\n\n15억 개의 파라미터를 갖췄으며, 8종의 차량과 4만 건 이상의 충돌 시뮬레이션 데이터를 학습했습니다.\n\n학습하지 않은 충돌 상황에서도 차량의 변형을 밀리미터 단위의 정확도로 예측한다고 합니다.\n\nLLM처럼 모델과 학습 데이터 규모가 커질수록 물리 예측 성능도 향상되는 것을 확인했습니다.\n\n2027년 1월 Hugging Face에 모델 가중치를 공개할 예정입니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DggQr3Tk88s",
+      "media": [
+        "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQOlX1-HJjLCEP7688znUhp1YZeVjXJghPJx7jX3EMVVa14XNiJHWpJFxqlVU0aoxCutt5LmY66-mEFgKmxjgtAO912eYQ9RtRAw2KA.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=yDMW5SMc0XwQ7kNvwGNKNCh&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk2NjcwMDAxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=50335ff47d17c065&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9GRjNDRTUyNDk1M0Y0MzRDQjI5NDQ3M0E1NzE5MUUxQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzFENDJCMDFFQkRGOTQ3OUVBODlERjg5MzgwNDA0OTFGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaA2-_Zwab5PxUCKAJDMywXQFJFHrhR64UYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U15xjSQ_ba3RoZYfu2LkE32WFtKp5FgHUAVTwEgIKsv7IYzRDSh1GwTExNIrDbDOd8d-CwUifpaNk--oozjt3lkYH43_N_9HyZSyeKWcCwIeoD3gz5rcrb2Q-Vo&oh=00_AQXRmi2mXqp9rdyadU-dyKen5Z1UO7XOh6pKIol3EWwHrQ&oe=6B143E67"
+      ],
+      "engagement": {
+        "likes": 44,
+        "replies": 2,
+        "reposts": 2,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044275420815628289",
+      "published_at": "2026-12-03T22:00:21Z",
+      "text": "이미지 한 장을 편집 가능한 여러 레이어로 분리해 주는 AI 모델이 오픈소스로 공개됐습니다.\n\nAnt Group의 Ming-Image-0.2-Design-Layer인데요.\n\n캐릭터의 머리카락, 얼굴, 의상 등을 개별 레이어로 분리하거나 원하는 영역의 객체만 추출할 수 있습니다.\n\n공개된 데모에서는 캐릭터 일러스트 한 장을 35개의 레이어로 분리했습니다.\n\n각 레이어를 투명 PNG로 다운로드할 수 있어 이미지 편집부터 2D 캐릭터 리깅, 애니메이션 제작까지 활용하기 좋겠네요.\n\nMIT 라이선스로 상업적 이용도 가능합니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DggJxFXjxgB",
+      "media": [
+        "https://scontent-sjc3-1.cdninstagram.com/o1/v/t16/f2/m84/AQND1jwWVPul8FmxSUJ_TNuA6z5QSgaAGGlw5mnY4aK1G4xDa4k0NhWOPkAdFs11HSj9Zre-R9UvNcs3QO1TOMtuEBS4_gUL2HOnlAw.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ohc=wqoWngD_kEUQ7kNvwEsT6b4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk2NjY4MjMxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7890c60179ce8720&_nc_vs=HBkcFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC84MjMxRTU4NTIzNzU0NEJGODY3NjlCRjIzQ0VFN0FFOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgKKJscCm-T8VAigCQzMsF0AgAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XongEA&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7_C81QJ8TWhWOh3hvmI_4stbPgWHhCRucz-qDhJeZ2-vF11KMQUk3aE3rq65PTFZ0aMyeiXQG5ORpMDkcAa08jIiuwoAaI7lfjmuhneAEgTnKnEbKpE2689Ujk&oh=00_AQWwLu60lYIFzQVh5fskKvOEP_0aPKxyS_NZNKelKHEVVw&oe=6B144029"
+      ],
+      "engagement": {
+        "likes": 379,
+        "replies": 9,
+        "reposts": 75,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044245433463315857",
+      "published_at": "2026-12-03T21:00:46Z",
+      "text": "구글은 게임에 정말 진심인 것 같습니다.\n\nGoogle Labs가 새로운 AI 게임 제작 도구 Pillowfort를 공개했는데요.\n\n아이디어를 입력하거나 직접 그린 스케치를 활용해 실제 플레이 가능한 2D·3D 게임을 제작할 수 있습니다.\n\n게임 제작 과정에서 사용자가 직접 세부 요소를 조정할 수 있으며, 기존 게임을 수정해 새로운 게임으로 재구성하는 것도 가능합니다.\n\nAI를 활용한 게임 제작의 진입장벽이 점점 낮아지고 있네요.\n\n현재 지원 국가의 만 18세 이상 사용자라면 이용 가능합니다.",
+      "permalink": "https://www.threads.com/@choi.openai/post/DggC8teE52R",
+      "media": [
+        "https://scontent-sjc6-1.cdninstagram.com/o1/v/t16/f2/m84/AQMjLQHKEeffSWzT_A0uJH6uXykrFWpSFBbiZ1bZ3Zo0cQaP4yGbrFIBAm9yVhS02dBNQOnOd2eWM7nT9UOOtMSPZILX44bv8ZeESRU.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_ohc=7s-wMH7BszUQ7kNvwH0M3rR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy4xMjgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5OTk2Njc0MzIxMTI4MzIsImFzc2V0X2FnZV9kYXlzIjowLCJ2aV91c2VjYXNlX2lkIjoxMDE2NCwiZHVyYXRpb25fcyI6NjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f2a256a68302ed4a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9CQzc5RDU5NTUzRDk0MTMzQjVDRkMxN0JFNDZENTIwQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0QxRUQxQzU1Mjg4OTQwNjhCQUZDRDU0MzhBMDFCNkQzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAi-71xKb5PxUCKAJDMywXQE5AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdeoHZeieAQA&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0VukxXjgPTkiwSjjTBxzzEHLCgmfKUFpSkBNDNmByDsIg6sCsdrotntlPVeD8Bh9qJ7BuZBnuPaM04LI-RTiFTHd7wHlg3gr4y-kRYh8DNs9mym2Oq1nZQ6IqU&oh=00_AQVl9uFAWKjb5t_efLnqEo5eJyhy0dRt_evaKLEq4lm5Dg&oe=6B146595"
+      ],
+      "engagement": {
+        "likes": 327,
+        "replies": 7,
+        "reposts": 57,
+        "quotes": 1
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044232022193046387",
+      "published_at": "2026-12-03T20:34:07Z",
+      "text": "🚨 속보) 미국 NSA의 긴급 암호 체계 전환 권고를 촉발한 기업은 오픈AI와 앤트로픽이었습니다.\n\nFT에 따르면 두 기업의 미공개 연구 성과는 기존 암호 체계가 예상보다 빠르게 AI의 위협에 노출될 수 있음을 보여줬는데요.\n\n두 기업은 미국 정부와 공동으로 대응 방안을 마련했다고 합니다.\n\nRSA-2048이 해독된 것은 아니며, 앞서 앤트로픽이 공개한 양자 암호학 논문과도 별개의 발견이라고 합니다.\n\n당장 즉각적인 위협은 없다고 하지만, 대체 어떤 발견을 한 것일까요?",
+      "permalink": "https://www.threads.com/@choi.openai/post/Dgf_5jQE4Nz",
+      "media": [
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/939554188_17999683203112832_5072422720768063242_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDIzMjAxNTU1NzYzNDczNQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNTM2LnNkci5yZWd1bGFyX3Bob3RvLkMzLkIxIn0%3D&_nc_ohc=3qaK7fNwmHMQ7kNvwHzxp2Q&_nc_oc=Adq6HCClpcxtuoD15WHMhtW5RkVhwoesjffSncHcKW-qtC6pUmV1Lk7qLrvn9-Kt8s0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWPS4ALLsZ12Qe7mvXH4JZYF0Ho-MJ7hz_V7iz524EMrg&oe=6B18409C",
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/935792741_17999683230112832_6126529636604425365_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDIzMjAxNTI5NzU3ODM5MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuNTM4LnNkci5yZWd1bGFyX3Bob3RvLkMzLkIxIn0%3D&_nc_ohc=mvHV_7OmupEQ7kNvwHKAX5x&_nc_oc=AdqRMtHV_8kzwaihBIFOB40-6gIdNuOjvPNgadlDMroDE1A0XoMtqC3bqjU7ZP7qjKw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQU6v3l3hamkjSl3iaeDPveqGcL3FlGUnvF4y9GLhPsDsg&oe=6B184B37"
+      ],
+      "engagement": {
+        "likes": 70,
+        "replies": 4,
+        "reposts": 8,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044214946535546401",
+      "published_at": "2026-12-03T20:00:12Z",
+      "text": "🚨 딥시크, 세계 최고 수준에 오른 모델은 가중치를 공개하지 않을 수 있다고 문서로 밝혔습니다.\n\n그동안 모델을 MIT 라이선스로 누구나 내려받게 해 온 딥시크가 공개하지 않는 조건을 직접 적었는데요.\n\n딥시크가 12월 3일 공개한 12쪽짜리 AI 시스템적 위험 관리 정책 요약과, 오픈 웨이트 공개를 세 단계로 나눈 내용을 정리했습니다 🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/Dgf8BETk54h",
+      "media": [
+        "https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/941614876_17999673087112832_1430427237414455503_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDIxNDk0NjUzNTU0NjQwMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjc4LnNkci5yZWd1bGFyX3Bob3RvLkMzLkI2In0%3D&_nc_ohc=6Y_TBlq1URkQ7kNvwEH5vj0&_nc_oc=Adqqm3TLe9C8veOBKWeiNQqF5L2jqcPSYgW0YxsmeY6PLOblE9HQufZxwwvldTvDhhQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sjc6-1.cdninstagram.com&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWGChPswHOT0ARReLZaMNSMNyhjEitrQmHnbWBEfBSAQQ&oe=6B1855B5"
+      ],
+      "engagement": {
+        "likes": 59,
+        "replies": 7,
+        "reposts": 0,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044199814291994673",
+      "published_at": "2026-12-03T19:30:08Z",
+      "text": "🚨 인터넷 다음 차례는 비트코인입니다.\n\n클라우드플레어가 양자내성암호 전환 시한을 2029년에서 2027년으로 앞당겼고, 비트코인은 하루 만에 5만 1천 달러 아래까지 떨어졌습니다.\n\n심지어 16년 넘게 잠들어 있던 초창기 채굴 지갑 16개가 한꺼번에 깨어났는데요.\n\n케라스를 만든 프랑수아 숄레는 '계산으로 살면 계산으로 죽는다'고 적었습니다.\n\nRSA와 타원곡선 이후 무엇이 바뀌는지, 지난 글에 이어 정리했습니다 🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/Dgf4k3Tkzgx",
+      "media": [
+        "https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/942132734_17999678169112832_2981829042975573495_n.webp?_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDE5OTgxNDI5MTk5NDY3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTIwMC5zZHIucmVndWxhcl9waG90by5DMy5BMSJ9&_nc_ohc=Lss7e1khB5kQ7kNvwH4QX8G&_nc_oc=Adqxrr8jgt0UKzoA6S8AkEUGKFiXkqVVa_31bol40pGGi_cmN7dNOcbgadaEBcyQUsg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_gid=ziq0JWd23O7NcnPW_a8FCw&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVLhXvwqhJBuIOu9Ag4X8gO2YyZFuTG_sImOuY8JxKSKA&oe=6B182D0C"
+      ],
+      "engagement": {
+        "likes": 131,
+        "replies": 19,
+        "reposts": 11,
+        "quotes": 0
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
+    {
+      "post_id": "4044184786662819601",
+      "published_at": "2026-12-03T19:00:17Z",
+      "text": "🚨 중국 AI 기업들이 부족한 반도체 성능을 기술력으로 메우고 있습니다.\n\nMiniMax가 2.74조 파라미터 규모의 MiniMax-M4를 공개하며 오픈웨이트 모델 평가 1위에 올랐습니다.\n\n특히 화웨이 칩에서의 연산 효율과 AI가 직접 전용 반도체를 설계한 사례가 놀라운데요.\n\nMiniMax-M4의 성능과 기술적 성과를 정리했습니다🧵",
+      "permalink": "https://www.threads.com/@choi.openai/post/Dgf1KLvE4cR",
+      "media": [
+        "https://scontent-nrt6-1.cdninstagram.com/v/t51.82787-15/941510318_17999670174112832_5963783274676296892_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDE4NDc4NjY2MjgxOTYwMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMjM4OS5zZHIucmVndWxhcl9waG90by5DMy5CNiJ9&_nc_ohc=LXMVrS4z7YIQ7kNvwHVVwzz&_nc_oc=Adr26UpWIpi6SIeFdrHfcGN7l29WCH_NnakiAOMzW64HHCG1cAPYQoHGovO8INRGtUw&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&_nc_gid=_J7yHKA7z6Tn2S1UyxbWKA&_nc_ss=7a30f&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVq-YI6sp0HiO_tDRhxh45obAJGLC7JzJCD7fCkH6djcg&oe=6B18411E"
+      ],
+      "engagement": {
+        "likes": null,
+        "replies": null,
+        "reposts": null,
+        "quotes": null
+      },
+      "first_seen_at": "2026-12-04T07:44:13.354391Z",
+      "last_seen_at": "2026-12-04T07:44:13.354391Z"
+    },
     {
       "post_id": "4043920517837865001",
       "published_at": "2026-12-03T10:15:13Z",
