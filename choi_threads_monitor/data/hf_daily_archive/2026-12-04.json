@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-04",
+  "items_count": 14,
+  "items": [
+    {
+      "id": "hf:2611.41659",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "url": "https://huggingface.co/papers/2611.41659",
+      "arxiv_url": "https://arxiv.org/abs/2611.41659",
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
+      "upvotes": 31,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://dang-ai.github.io/ScreenSpot-Efficiency/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.03907",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "url": "https://huggingface.co/papers/2612.03907",
+      "arxiv_url": "https://arxiv.org/abs/2612.03907",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.",
+      "upvotes": 17,
+      "comments": 1,
+      "has_code": true,
+      "project_page": null,
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.03411",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "url": "https://huggingface.co/papers/2612.03411",
+      "arxiv_url": "https://arxiv.org/abs/2612.03411",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules of this system, namely stability rules that set the solver parameters of each part from its material and geometry, simulation-free validation that statically checks the physical validity of each edit, and in-simulation validation, which the loop runs on development assets under a library of everyday actions. To represent everyday objects, the agent writes an executable part program in which every part is typed as a rigid body, rod, shell or volume, and the parts are joined by couplings. We further build DailyAct, a benchmark that tests the stability and function of generated assets under everyday actions. Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot. We also test the self-improving loop on deformable objects and liquids, and show that the improvements the agent makes by itself carry over to objects it has not seen.",
+      "upvotes": 17,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://nvlabs.github.io/USDCraft/v2/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.02821",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "url": "https://huggingface.co/papers/2612.02821",
+      "arxiv_url": "https://arxiv.org/abs/2612.02821",
+      "published_at": "2026-12-01T00:00:00Z",
+      "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.",
+      "upvotes": 12,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://allenai.org/blog/dr-tulu2",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.04347",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "url": "https://huggingface.co/papers/2612.04347",
+      "arxiv_url": "https://arxiv.org/abs/2612.04347",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronized at each timestep first exchange spatial evidence, and the resulting features are then aggregated into a TTT fast-weight memory. This hierarchy bounds explicit attention while enabling long-range temporal aggregation. To model motion, we separate static and dynamic Gaussians, propagate dynamic instances using object-motion cues, and apply dynamic-region and temporal-warp supervision. On long-horizon nuScenes and zero-shot Waymo and Argoverse 2 evaluations, TTT-Drive outperforms the evaluated baselines in full-image and dynamic-region quality while remaining feasible at horizons where several attention-based methods run out of memory. Our project page: https://aim-uofa.github.io/TTT-Drive/",
+      "upvotes": 11,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://aim-uofa.github.io/TTT-Drive/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.03306",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "Rethinking Active Perception with Passive VLMs",
+      "url": "https://huggingface.co/papers/2612.03306",
+      "arxiv_url": "https://arxiv.org/abs/2612.03306",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active perception acquires such missing evidence, yet choosing an informative action requires anticipating a view not yet seen. This choice often comes from an exploration strategy developed separately from the model that interprets observations. We show that pretrained VLMs already know how to explore, and identify the conditions under which this capability approaches oracle-view accuracy. One frozen VLM selects camera and interaction commands and decides when to answer, without additional active perception training or an external exploration strategy. We elicit this capability by having the model state the evidence it needs, predict what an action will reveal, and review the resulting observation before choosing its next action. Across 17 tasks and 2,420 ESI-Bench questions, Qwen3.8-27B and Muse Glimmer-30B reach 72.8% and 68.3% average task accuracy, within 0.7 and 2.5 points of their oracle-view accuracies, and on held-out scenes Qwen exceeds the strongest of five exploration baselines by 11.2 points with fewer actions. This elicitation helps when the model reasons over it, raising Qwen's accuracy over the benchmark's original setup by 5.9 points with reasoning but only 0.5 points without it. Most remaining errors come from answering incorrectly despite sufficient evidence or stopping before acquiring it, not from running out of actions. On a physical mobile manipulator, Qwen answers 66.9% of 160 questions across eight tasks, against 24.4% from the initial view and 71.9% from oracle views captured by a human operator.",
+      "upvotes": 11,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://leesangoh.github.io/rethinking-active-perception/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.05675",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "url": "https://huggingface.co/papers/2612.05675",
+      "arxiv_url": "https://arxiv.org/abs/2612.05675",
+      "published_at": "2026-12-03T00:00:00Z",
+      "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can coding agents predict three-dimensional protein structures from amino acid sequences across a standardized set of targets? To answer this question, we introduce Dream-Folding-Bench, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. We evaluate 12 frontier coding agents from Google, OpenAI, and Anthropic on CASP16 targets, with access to sequence and structure databases in the open-book setting and without access to those databases in the closed-book setting. The best agents, Fable 5.2, achieve a mean GDT\\_TS of 56.9 in the open-book setting and 24.1 in the closed-book setting. With database access, agents approach AlphaFold~3 on targets with close structural templates, while their mean GDT\\_TS falls below half of AlphaFold~3's on targets for which template search finds no match. We also find that the feedback from Rosetta and the traditional force field barely outperforms random guessing when selecting the better of two attempts by the same agent during a session. Together, these results show that we have totally underestimated the power of coding agents on protein folding.",
+      "upvotes": 10,
+      "comments": 1,
+      "has_code": false,
+      "project_page": null,
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.04334",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "Native Autoregressive Few-step Video Diffusion Model",
+      "url": "https://huggingface.co/papers/2612.04334",
+      "arxiv_url": "https://arxiv.org/abs/2612.04334",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding suboptimal performance. Our method introduces (1) multi-step autoregressive video pretraining with an independent KV writer and Decoupled Muon optimizer for faster convergence and better performance; and (2) Causal Score Distillation (CSD) that removes the need for a bidirectional score model in few-step distillation. For image-to-video generation on UCF-101, our NAR consistently outperforms the bidirectional model by 21.5% and bidirectional-teacher-forcing training by 24.2% in FVD. Evaluated on VBench text-to-video generation, our NAR outperforms Wan2.1-1.3B and MAGI-1-4.5B, and is comparable to Causal Forcing. To the best of our knowledge, we present the first complete native autoregressive video pipeline from pretraining to few-step distillation, achieving high-quality, few-step video generators.",
+      "upvotes": 5,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://native-ar-video.github.io/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.02243",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+      "url": "https://huggingface.co/papers/2612.02243",
+      "arxiv_url": "https://arxiv.org/abs/2612.02243",
+      "published_at": "2026-12-01T00:00:00Z",
+      "summary": "Multimodal large language models (MLLMs) predominantly rely on CLIP-style vision encoders trained with image-text contrastive learning, leading to a limitation when MLLMs are deployed in the physical world. Recent works attempt to enhance the spatial capability of CLIP-style vision encoders. However, by incorporating both semantic and spatial information into the same patch tokens, these methods ultimately end up sacrificing one capability in exchange for the other. Taking inspiration from biological vision, where semantic (\"what\") and spatial (\"where\") information are processed by separate cortical pathways, we model the two information as decoupled token sets within a single encoder. We present Side-Decoupled Language-Image Pre-Training (SdLIP), a vision foundation model that decouples visual representation into a full set of patch tokens and a small set of learnable composer tokens. The composer tokens interact with the patch tokens and are aligned to language through captioning supervision on image-text pairs, while the patch tokens are preserved through spatial alignment with the pre-trained SSL backbone. SdLIP surpasses the spatial capability of DINOv3 backbone on depth estimation and semantic segmentation, matches SigLIP2 on general VQA, and achieves the best overall spatial intelligence while substantially improving robotic intelligence. These results suggest that decoupling the \"what\" and the \"where\" into complementary token sets inside one encoder is a practical method toward stronger visual representation for physical intelligence.",
+      "upvotes": 4,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://almoonysl.github.io/projects/sdlip",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.01893",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "KnowinAgent-for-RoboDojo Technical Report",
+      "url": "https://huggingface.co/papers/2612.01893",
+      "arxiv_url": "https://arxiv.org/abs/2612.01893",
+      "published_at": "2026-12-01T00:00:00Z",
+      "summary": "We present KnowinAgent-for-RoboDojo (KARD), an embodied-agent harness for bimanual manipulation built around a fixed vision-language model (VLM) without demonstrations or weight updates. A coding agent controls both arms through short Python programs with immediate outcome checks, delegating fine contact alignment to a local agent under explicit step and motion limits. During scored practice, the agent edits instructions and Python helpers through interaction; cross-run review removes scene-specific coordinates and angles before freezing the skill for testing. At test time, active wrist views and calibrated 3D tools estimate object poses from RGB images alone, while stage budgets and home-return checks bound recovery. In local evaluation across 270 RoboDojo episodes (54 task variants), the RSI version of KARD with GPT-6 Astra achieves a mean score of 87.60/100 (82.8% success rate) from a median of two practice episodes and reuses standard-layout skills unmodified on 11 of 12 randomized variants. Without demonstrations, KARD also achieves 95.0% average success across 10 RoboTwin 2.0 tasks and improves the open-weight Qwen3.8-Flash-Next on RoboDojo from 31.4 to 36.8. Physical trials demonstrate online correction under grasp slip, transparent-object depth failure, and occlusion.",
+      "upvotes": 3,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://robo-harness.github.io/KnowinAgent-for-RoboDojo/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2611.32562",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing",
+      "url": "https://huggingface.co/papers/2611.32562",
+      "arxiv_url": "https://arxiv.org/abs/2611.32562",
+      "published_at": "2026-11-24T00:00:00Z",
+      "summary": "Sol-Attn (Sparsifying online attention) combines sparse exact computation with low-cost representative approximation to accelerate training-free inference in diffusion video models. However, intra-block attention can focus on only a few tokens. While preserving these key interactions exactly, the block-level decision incurs the cost of evaluating many low-response members. We propose Sol^{3}, a training-free hierarchical sparse attention method that further refines how exact computations are allocated. First, we introduce Gaussian-guided hierarchical routing, which determines the scope of exact computation step by step, from blocks to tokens, using statistical thresholds at each level. Only a subset of members within Mixed blocks that require refinement is selected for exact computation, while representative terms approximate the remaining members. We further design heterogeneous routing statistics that combine block-center correlations with variations in Key and Value within blocks to identify blocks that are difficult to approximate. Among these Mixed blocks, we uniformly compare raw token relevance to select members requiring exact computation. Experiments on video generation, audio-video co-generation, and world simulation tasks demonstrate that Sol^{3} achieves 86% attention sparsity and delivers a 3.07times attention speedup while preserving quality. Our code is available at https://github.com/FofGofx/sol3.",
+      "upvotes": 3,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://fofgofx.github.io/sol3/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.00725",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "url": "https://huggingface.co/papers/2612.00725",
+      "arxiv_url": "https://arxiv.org/abs/2612.00725",
+      "published_at": "2026-12-01T00:00:00Z",
+      "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.",
+      "upvotes": 2,
+      "comments": 2,
+      "has_code": true,
+      "project_page": "https://r1234chen.github.io/PuzzleMixEscape/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.05654",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "url": "https://huggingface.co/papers/2612.05654",
+      "arxiv_url": "https://arxiv.org/abs/2612.05654",
+      "published_at": "2026-12-03T00:00:00Z",
+      "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels. To reduce manual effort, TensorLean verifies the kernel's compiled PTX against tensor-level specifications that can be shared across kernels and their thousands of instances. Given the kernel's PTX, TensorLean builds a symbolic happens-before graph over formalized PTX semantics to capture all valid inputs, launch configurations, and concurrent schedules in a single run. On this graph, it first verifies data-race freedom and termination, thereby reducing concurrent executions to finite, sequential ones. It then uses a push/pull model to compute PTX memory updates and proves their functional correctness against the specification over reals with SMT solvers. Finally, TensorLean extends the correctness guarantee to the kernel's actual floating-point PTX via inductive round-off bound inference. For scalability, TensorLean further automatically infers tile-loop invariants and decomposes proof goals via user-provided assertion hints. We mechanize the PTX semantics and soundness proofs in Lean 4 and evaluate TensorLean on 2,078 kernel instances covering all 143 kernels in FlashAttention-2, -3, and -4, DeepSeek DeepGEMM, and LinkedIn Liger Kernel. It proves 1,180 instances correct and uncovers 66 unique, previously unknown correctness bugs in 888 of the remaining instances, all reported to developers.",
+      "upvotes": 1,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://tensorlean.ai/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    },
+    {
+      "id": "hf:2612.05164",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2026-12-04",
+      "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "url": "https://huggingface.co/papers/2612.05164",
+      "arxiv_url": "https://arxiv.org/abs/2612.05164",
+      "published_at": "2026-12-03T00:00:00Z",
+      "summary": "Advancements in multimodal large language models (MLLMs) have sparked growing interest in their ability to perform long-horizon agentic tasks, with an increasing demand for rigorous evaluation of frontier agents over extended interactions. In this context, video games continue to serve as evaluation platforms due to their inherently diverse challenges, dynamic environments, and measurable outcomes. However, existing game benchmarks often rely on symbolic observations, constrain interaction to fixed agent loops, or focus on short episodes, limiting their coverage of sustained multimodal decision-making and compatibility with modern agent harnesses. To bridge this gap, we introduce GameStation, a benchmark for fine-grained evaluation of multimodal agents on long-horizon tasks in modern video games. It comprises 130 tasks across nine games covering puzzle and spatial reasoning, strategic planning, compositional execution, and sensorimotor control, with task templates supporting further expansion. Furthermore, we introduce GameStationHarness (GSH), an extensible harness designed to support reliable agent execution on game tasks spanning hundreds or thousands of interaction rounds. Evaluations of frontier proprietary and open-source MLLMs and GUI-native models show that even the strongest models struggle to complete these tasks, while overall assessment scores vary by more than 40 points across models. Further experiments demonstrate the effectiveness of GSH compared with existing game harness, as well as provide insights into how harness design affects task performance and decision cost across models.",
+      "upvotes": 1,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://xrose3159.github.io/GameStation/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2026-12-04T04:07:40.642171Z",
+      "last_seen_at": "2026-12-04T04:07:40.642171Z"
+    }
+  ]
+}
