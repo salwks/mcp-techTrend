@@ -1,0 +1,166 @@
+{
+  "date": "2027-01-01",
+  "items_count": 8,
+  "items": [
+    {
+      "id": "hf:2612.51192",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2027-01-01",
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "arxiv_url": "https://arxiv.org/abs/2612.51192",
+      "published_at": "2026-12-31T00:00:00Z",
+      "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajectories for unseen tasks and uses video understanding to evaluate and select successful rollouts. These selected videos are then incorporated into test-time finetuning, without requiring additional action demonstrations or physical interactions. Extensive experiments in simulation and real-world Franka manipulation demonstrate that DreamOne substantially improves generalization to unseen tasks while preserving existing capabilities, with further gains from iterative self-improvement. We further show that video-only training exhibits favorable scaling behavior and enables efficient adaptation without action labels, suggesting a promising direction for training general multimodal models beyond WAMs.",
+      "upvotes": 23,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://projects.thelabone.org/dreamone/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2027-01-01T10:55:06.219106Z",
+      "last_seen_at": "2027-01-01T10:55:06.219106Z"
+    },
+    {
+      "id": "hf:2612.44359",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2027-01-01",
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "arxiv_url": "https://arxiv.org/abs/2612.44359",
+      "published_at": "2026-12-29T00:00:00Z",
+      "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively explore a live reference application and reconstruct its behavior in a deployable implementation, without access to its source code. To evaluate task performance, we introduce a novel cross-layer protocol that jointly verifies interface, service, and persistence behavior, preventing frontend-only mocks from passing. The benchmark comprises 40 real-world applications spanning six domains, with reference implementations totaling 18,510,582 lines of code. To scale this evaluation, our fully automated pipeline generates 14,302 verified executable tests with 526,229 assertions. Our experiments across five leading LLMs show that frontier LLMs remain far from complete real-world application reconstruction. None of the five models reaches the 95% test pass rate required for near-complete reconstruction on any application. Together, these results establish webProgramBench as a rigorous benchmark for measuring LLM capabilities in autonomous, closed-loop software engineering.",
+      "upvotes": 15,
+      "comments": 3,
+      "has_code": true,
+      "project_page": "https://webprogrambench.com/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2027-01-01T10:55:06.219106Z",
+      "last_seen_at": "2027-01-01T10:55:06.219106Z"
+    },
+    {
+      "id": "hf:2612.47935",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2027-01-01",
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "arxiv_url": "https://arxiv.org/abs/2612.47935",
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-critical steps. Second, a learnable wrapper of two lightweight VLMs reduces VLM overhead during execution: an advisor supplies in-distribution subtask phrasing to prevent costly retries, while a fast judge monitors execution on the fly and wakes System 2 only when needed. Third, offline recursive co-evolution improves the system iteratively: an external agent diagnoses failures to refine harness strategies and its own diagnosis process, while data flywheels retrain both wrapper models from closed-loop rollouts. Our framework offers two modes: in Reflex-RUA-Turbo, System 2 decides when to use each branch for peak accuracy, whereas Reflex-RUA-Flash defaults to the fast branch and turns to the slow branch only upon execution errors, failures, or stalls. On RoboDojo, Reflex-RUA-Turbo achieves 80.1% success and an 83.5 progress score across all five dimensions, cutting API cost by 86.9% over RoboProbe and by 31.9% over HexaShell. Reflex-RUA-Flash reaches 71.5% success and a 77.6 progress score while cutting API cost by 69.7% and runtime by 31.6% compared to HexaShell.",
+      "upvotes": 10,
+      "comments": 1,
+      "has_code": false,
+      "project_page": null,
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2027-01-01T10:55:06.219106Z",
+      "last_seen_at": "2027-01-01T10:55:06.219106Z"
+    },
+    {
+      "id": "hf:2612.49296",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2027-01-01",
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "arxiv_url": "https://arxiv.org/abs/2612.49296",
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues,  resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to preserve original attention weights while applying standard inverted dropout exclusively to historical values, thereby preserving the expected attention output. Furthermore, we find that a model trained this way becomes naturally robust to incomplete history, allowing us to directly drop historical KV tokens at inference to both accelerate generation and further boost performance. Across Self Forcing, Causal Forcing, and LongLive,  consistently improves visual quality, motion dynamics, and temporal stability at 60- and 240-second horizons, while reducing per-chunk inference latency by 11.1\\%.",
+      "upvotes": 7,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://zanue.github.io/dropout-forcing/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2027-01-01T10:55:06.219106Z",
+      "last_seen_at": "2027-01-01T10:55:06.219106Z"
+    },
+    {
+      "id": "hf:2612.48314",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2027-01-01",
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "arxiv_url": "https://arxiv.org/abs/2612.48314",
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality through code. We build a training-free system that decompiles inputs into the program, compiles it into omni-modal outputs and revises it across turns with one pretrained multimodal model. Experiments show that UniPR matches systems with dedicated generative models in semantic quality, achieves stronger synergy than existing unified models and preserves content across modalities, turns, inputs and time. Overall, executable programs serve as a unified representation for omni-modality and make multimodal generation transparent, controllable and editable. The project website is https://Omni-Galaxies.github.io/UniPR",
+      "upvotes": 6,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://omni-galaxies.github.io/UniPR/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2027-01-01T10:55:06.219106Z",
+      "last_seen_at": "2027-01-01T10:55:06.219106Z"
+    },
+    {
+      "id": "hf:2612.43762",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2027-01-01",
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "arxiv_url": "https://arxiv.org/abs/2612.43762",
+      "published_at": "2026-12-24T00:00:00Z",
+      "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data rank hyperparameters or architectures as the full dataset does. To study this, we introduce the Dataset Distillation Testbed (DataDistillBed), which spans 13 DD methods, five datasets up to ImageNet-1K, and diverse hyperparameter configurations and convolutional architectures. Our results show that DD delivers on its promises only in part. At matched training budgets, distilled data do not yet replace the full dataset. As proxies for search, however, they rank training hyperparameters largely as the full dataset does (median Spearman correlation 0.83 at 50 images per class), though architectures less faithfully (0.52). Case studies that use DD to retrace the design of ConvNeXt and EfficientNet show its practicality and limitations. We further analyze how consistency relates to accuracy, compression ratio, training cost, and individual hyperparameters. Building on these findings, we design a search strategy that uses distilled data as a cheap first stage and matches the strongest full-data baselines at about half of the simulated search-stage cost. Because accuracy depends strongly on training hyperparameters, we also propose an evaluation protocol that compares DD methods under shared, randomly drawn training configurations and reports consistency alongside accuracy. We hope that the release of DataDistillBed will catalyze more rigorous, reproducible, and practically effective DD methods.",
+      "upvotes": 1,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://namelessness5.github.io/datadistillbed/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2027-01-01T10:55:06.219106Z",
+      "last_seen_at": "2027-01-01T10:55:06.219106Z"
+    },
+    {
+      "id": "hf:2609.37656",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2027-01-01",
+      "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+      "url": "https://huggingface.co/papers/2609.37656",
+      "arxiv_url": "https://arxiv.org/abs/2609.37656",
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence may influence the generated response through multiple intermediate reasoning paths, while existing methods trace only a limited subset of these paths, causing important visual contributions to be underestimated. Motivated by these insights, we introduce VTrace, a multimodal token-attribution framework that traces input contributions through intermediate reasoning and calibrates attribution scores across modalities. VTrace constructs pairwise attributions that highlight token-specific contributions and aggregates all forward attribution paths in closed form to account for both direct and indirect contributions. Cross-modal calibration then rescales image and text attribution scores using modality contributions estimated from response-likelihood changes, enabling a unified ranking of input tokens. Evaluations against seven baselines across six visual reasoning benchmarks demonstrate the superior attribution faithfulness. Project page: https://vtrace-attribution.github.io/.",
+      "upvotes": 1,
+      "comments": 1,
+      "has_code": false,
+      "project_page": "https://vtrace-attribution.github.io/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2027-01-01T10:55:06.219106Z",
+      "last_seen_at": "2027-01-01T10:55:06.219106Z"
+    },
+    {
+      "id": "hf:2612.47348",
+      "source": "hf_daily_papers",
+      "type": "paper",
+      "daily_papers_date": "2027-01-01",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "arxiv_url": "https://arxiv.org/abs/2612.47348",
+      "published_at": "2026-12-29T00:00:00Z",
+      "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed.\n  We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge F_1 from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on large graphs, where only one of 11 full-budget prompts fits its context window.\n  To understand how GPT-6-Astra uses numerical evidence, we examine its predictions when labels are hidden or misleading. With anonymous labels, interventional samples help GPT-6-Astra distinguish cause from effect. When we change causal relationships but keep variable names fixed, GPT-6-Astra rejects most obsolete edges yet recovers only 52.13% of new edges. These findings motivate four open problems in building models that can reason over large datasets and recognize when numerical evidence warrants revising prior knowledge.",
+      "upvotes": 0,
+      "comments": 1,
+      "has_code": true,
+      "project_page": "https://chenyuen0103.github.io/causalmix/",
+      "signals": [
+        "huggingface_daily_papers"
+      ],
+      "first_seen_at": "2027-01-01T10:55:06.219106Z",
+      "last_seen_at": "2027-01-01T10:55:06.219106Z"
+    }
+  ]
+}
